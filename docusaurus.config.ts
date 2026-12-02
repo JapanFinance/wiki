@@ -88,7 +88,7 @@ const config: Config = {
   themeConfig:
     {
       announcementBar: {
-        content: '🧮 Check out the <a href="https://kei3.japanfinance.org" target="_blank">Calculator</a>! 🧮',
+        content: '🧮 Check out the <a href="https://kei3.japanfinance.org/take-home/" target="_blank">Calculator</a>! 🧮',
       },
       colorMode: {
         respectPrefersColorScheme: true,
@@ -112,7 +112,7 @@ const config: Config = {
             label: 'Wiki',
           },
           {
-            href: 'https://kei3.japanfinance.org',
+            href: 'https://kei3.japanfinance.org/take-home/',
             position: 'left',
             label: 'Calculator',
             'aria-label': 'JapanFinance Calculator',
