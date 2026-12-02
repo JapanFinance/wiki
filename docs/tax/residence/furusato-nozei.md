@@ -93,6 +93,7 @@ Amount donated should be equal to :
 
 # Previous Megathreads:
 
+* 2026 - https://www.reddit.com/r/JapanFinance/comments/1yauf70/2026_furusato_nozei_question_thread/
 * 2025 - https://www.reddit.com/r/JapanFinance/comments/1pfnpgp/2025_furusato_nozei_question_thread/
 * 2024 - https://www.reddit.com/r/JapanFinance/comments/1h3xa4p/2024_furusato_nozei_question_thread/
 * 2023 - https://www.reddit.com/r/JapanFinance/comments/18dk8rx/2023_furusato_nozei_question_thread/
