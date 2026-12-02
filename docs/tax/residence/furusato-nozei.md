@@ -8,6 +8,8 @@ The cost to use the furusato-nozei programme is ¥2000; the rest of the donation
 
 ## What are the limits?
 
+> ***Important Note*** - *recalculate your limits each year, as underlying changes to the tax code and how various deductions are applied may shift your limits between years, even if your income is the same!*
+
 * Estimate your own taxable income.
 
 * If you do one-stop or your taxable income is less than 1.95 million yen, any of the regular FN donation limit calculation sites -- such as [this one](https://www.furusato-tax.jp/about/easy_simulation) or [the more advanced, but accurate one](https://www.furusato-tax.jp/about/simulation) -- should be fine. Otherwise, use [kei3](https://kei3.japanfinance.org/) or [this tool](https://kaikei7.com/furusato_nouzei_keisan/) to calculate your FN donation limit accurately.
