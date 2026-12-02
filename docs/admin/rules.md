@@ -76,7 +76,7 @@ Posts promoting or seeking feedback on "homemade" tools (calculators, simulators
 1. It is clear that the tool has been made with care (i.e., not just vibe-coded in an afternoon) and cites authoritative sources.
 2. The user who made the tool has a long history of making useful contributions to r/JapanFinance.
 
-Also keep in mind that the subreddit has its own [take-home pay calculator](https://kei3.japanfinance.org/). Users with feedback about the sub's calculator (or feature requests, etc.) are encouraged to [contact the mods](https://www.reddit.com/message/compose?to=r/JapanFinance).
+Also keep in mind that the subreddit has its own [take-home pay calculator](https://kei3.japanfinance.org/take-home/). Users with feedback about the sub's calculator (or feature requests, etc.) are encouraged to [contact the mods](https://www.reddit.com/message/compose?to=r/JapanFinance).
 
 ## Rule 6: Use the "US Taxpayer" user flair if applicable
 
