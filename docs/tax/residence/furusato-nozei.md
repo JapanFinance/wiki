@@ -10,7 +10,7 @@ The cost to use the furusato-nozei programme is ¥2000; the rest of the donation
 
 * Estimate your own taxable income.
 
-* If you do one-stop or your taxable income is less than 1.95 million yen, any of the regular FN donation limit calculation sites -- such as [this one](https://www.furusato-tax.jp/about/easy_simulation) or [the more advanced, but accurate one](https://www.furusato-tax.jp/about/simulation) -- should be fine. Otherwise, use [this tool](https://kaikei7.com/furusato_nouzei_keisan/) to calculate your FN donation limit accurately.
+* If you do one-stop or your taxable income is less than 1.95 million yen, any of the regular FN donation limit calculation sites -- such as [this one](https://www.furusato-tax.jp/about/easy_simulation) or [the more advanced, but accurate one](https://www.furusato-tax.jp/about/simulation) -- should be fine. Otherwise, use [kei3](https://kei3.japanfinance.org/) or [this tool](https://kaikei7.com/furusato_nouzei_keisan/) to calculate your FN donation limit accurately.
 
 * If you have a residential mortgage tax credit and don’t do one-stop, avoid the regular calculation sites unless your taxable income is at least 10x larger than your tax credit (e.g., if you are eligible for a 200,000 yen credit, your taxable income should be at least 2,000,000 yen).
 
