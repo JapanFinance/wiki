@@ -261,6 +261,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@argos-ci/api-client@npm:0.40.0":
+  version: 0.40.0
+  resolution: "@argos-ci/api-client@npm:0.40.0"
+  dependencies:
+    debug: "npm:^4.4.3"
+    openapi-fetch: "npm:^0.17.0"
+    p-retry: "npm:^9.0.0"
+  checksum: 10c0/91c5f456fcac035d596ebf9aec0f8980009593de181da0f7c0e589305fb57e5eec9e16343620896f7da2c2a525e3936b47fa8e5965049723385d2c065beb841d
+  languageName: node
+  linkType: hard
+
 "@argos-ci/browser@npm:6.6.1":
   version: 6.6.1
   resolution: "@argos-ci/browser@npm:6.6.1"
@@ -268,19 +279,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@argos-ci/cli@npm:^7.1.0":
-  version: 7.1.0
-  resolution: "@argos-ci/cli@npm:7.1.0"
+"@argos-ci/cli@npm:^7.2.0":
+  version: 7.2.0
+  resolution: "@argos-ci/cli@npm:7.2.0"
   dependencies:
-    "@argos-ci/api-client": "npm:0.39.1"
-    "@argos-ci/core": "npm:7.1.0"
+    "@argos-ci/api-client": "npm:0.40.0"
+    "@argos-ci/core": "npm:7.1.1"
     "@vercel/detect-agent": "npm:^1.2.7"
     commander: "npm:^15.1.0"
     open: "npm:^11.0.4"
     ora: "npm:^10.0.0"
   bin:
     argos: bin/argos-cli.js
-  checksum: 10c0/bb797128588eb43594bd6a53a5f0edd74221a2c25b1c7f1efb0e87d43aa056611172c0d4ba2950e2cded31f311277eb7587ca10ca61bf527dab619bb590d9403
+  checksum: 10c0/45f1ad943f6c99febcefedc534c3d6447534e0555caffb3a1eb0fa6433882d1d1e94e1c3aef781f6e42c9c278c24886fcf1a40c3ac786b334117d485da212302
   languageName: node
   linkType: hard
 
@@ -298,6 +309,23 @@ __metadata:
     sharp: "npm:^0.35.6"
     tmp: "npm:^0.2.7"
   checksum: 10c0/f3351b921b7dceb99ca54c97bdbebd9e7ac63b9c28b25e69226dd26ec39bb5170227fe0f9a88f4dfa41ea29d4fec60d96c032814bf14cd99bae19aef7d878a5f
+  languageName: node
+  linkType: hard
+
+"@argos-ci/core@npm:7.1.1":
+  version: 7.1.1
+  resolution: "@argos-ci/core@npm:7.1.1"
+  dependencies:
+    "@argos-ci/api-client": "npm:0.40.0"
+    "@argos-ci/util": "npm:5.0.0"
+    convict: "npm:^6.2.5"
+    debug: "npm:^4.4.3"
+    fast-glob: "npm:^3.3.3"
+    mime-types: "npm:^3.0.2"
+    p-retry: "npm:^9.0.0"
+    sharp: "npm:^0.35.6"
+    tmp: "npm:^0.2.7"
+  checksum: 10c0/d66c49fa20f9f3f05a8fcf3cf76168bdf82bf3bfa5dd9f7965d8f75a5db997492fec5430606d8d06ad091c24edd9992643454ffebde723d5ed2912b7a61ba089
   languageName: node
   linkType: hard
 
@@ -11105,7 +11133,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "japanfinance-wiki@workspace:."
   dependencies:
-    "@argos-ci/cli": "npm:^7.1.0"
+    "@argos-ci/cli": "npm:^7.2.0"
     "@argos-ci/playwright": "npm:^8.0.2"
     "@docusaurus/core": "npm:3.10.2"
     "@docusaurus/faster": "npm:^3.10.2"
