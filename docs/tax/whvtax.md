@@ -21,12 +21,12 @@ When a foreigner moves to Japan (ignoring tourists, etc.), there are three possi
 While there are no hard-and-fast rules, scenario 1 *typically* applies to people who:
 
 * Move to Japan on a spouse visa.
-* Move to Japan to work for a Japanese employer on an indefinite/long-term (e.g., >1 year) basis.
+* Move to Japan to work for a Japanese employer on an indefinite/long-term (e.g., more than 1 year) basis.
 * Move to Japan for long-term study at a Japanese institution (e.g., multi-year degree program).
 
 Scenario 2 *typically* applies to people who:
 
-* Move to Japan to work for a Japanese employer on a temporary/short-term (e.g., <1 year) basis, but subsequently change to an indefinite/long-term employment situation.
+* Move to Japan to work for a Japanese employer on a temporary/short-term (e.g., less than 1 year) basis, but subsequently change to an indefinite/long-term employment situation.
 * Move to Japan for short-term study at a Japanese institution, but subsequently change to a long-term study program or become employed by a Japanese employer on an indefinite/long-term basis.
 
 Scenario 3 *typically* applies to people who:
