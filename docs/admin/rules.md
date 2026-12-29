@@ -84,11 +84,11 @@ As described on the IRS's website [here](https://www.irs.gov/individuals/interna
 
 To attach the flair, use the "Community options" menu on the sub's homepage (or equivalent, depending on how you are accessing reddit). If you believe yourself to be a "US person" but would prefer not to publicly declare your status as such, please refrain from asking or expecting users to provide you with information applicable to "US persons". If you do not have the "US Taxpayer" flair and you ask for information applicable to "US persons", we may remove your post or comment until you attach the appropriate flair.
 
-## Rule 7: Don't cite LLMs
+## Rule 7: Be a Human
 
-While LLMs (ChatGPT, etc.) can be powerful tools in the right hands, they are not reliable sources of information when it comes to the types of issues typically discussed in this subreddit. Users come to r/JapanFinance to discuss personal finance topics with other humans, not to waste their time replying to LLM-generated content.
+Users come to r/JapanFinance to discuss personal finance topics with other humans, not to waste their time replying to LLM-generated content.
 
-We understand that users may still choose to use LLMs as part of their research. Such use is not prohibited by Rule 7, of course. However, **Rule 7 prohibits posts and comments that defer to LLM-generated content or cite LLM-generated content**.
+We appreciate that users may choose to use LLMs as part of their research. Such use is not prohibited by Rule 7, of course. However, **Rule 7 prohibits posts and comments that contain LLM-generated content, defer to LLM-generated content or cite LLM-generated content**.
 
 This prohibition covers posts and comments that do not *explicitly* rely on LLM output, if it appears to moderators that the author is implicitly relying on LLM-generated content or that the post/comment itself includes LLM-generated content.
 
